@@ -1,0 +1,10 @@
+section,grp,payments,pct_of_payments,pct_of_value,avg_value,median_value
+type,boleto,19479,19.0,18.0,144.6,93.8
+type,credit_card,75676,74.0,78.5,162.6,106.9
+type,debit_card,1514,1.5,1.4,140.1,89.3
+type,voucher,5584,5.5,2.2,62.5,39.0
+instalments,1. single payment,25094,33.2,19.5,95.8,67.9
+instalments,2. 2-3 instalments,22567,29.8,24.6,133.9,109.8
+instalments,3. 4-6 instalments,16019,21.2,23.5,180.9,127.3
+instalments,4. 7-10 instalments,11660,15.4,31.4,331.4,205.3
+instalments,5. 11+ instalments,336,0.4,1.0,360.2,216.2

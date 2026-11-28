@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+# raw data: 62 MB, re-download with scripts/01_download.py
+data/raw/
+# large cleaned tables are rebuilt by scripts/02_clean.py
+data/clean/*.parquet
+outputs/*.duckdb
+.DS_Store

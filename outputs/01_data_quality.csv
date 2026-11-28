@@ -1,0 +1,28 @@
+category,check_name,failing_rows,handling
+dates,approved before purchase,0,none needed
+dates,delivered before purchase,0,none needed
+dates,delivered to customer before carrier pickup,23,kept; delay uses purchase and estimate only
+dates,delivery date present but status not delivered,6,"delivery metrics use dates, so these are included"
+dates,estimated delivery before purchase date,0,none needed
+dates,handed to carrier before purchase,166,kept; funnel uses non-NULL only
+dates,orders outside the reliable window (2016 and Sep-Oct 2018),349,excluded by v_orders
+dates,review created before purchase,75,none needed
+duplicates,customers: customer_unique_id with more than one customer_id,2997,expected: customer_id is per order; cohorts use customer_unique_id
+duplicates,order_reviews: orders with more than one review,555,keep latest review per order (v_review_latest)
+duplicates,order_reviews: review_id reused on several orders,802,"PK is (review_id, order_id)"
+duplicates,orders: repeated order_id,0,none needed
+money,items with price <= 0,0,none needed
+money,orders where payments differ from items+freight by > 1 BRL,249,payments include instalment interest and vouchers; revenue uses items
+nulls,orders: delivered status but no carrier date,2,funnel keeps them as delivered only via the date chain
+nulls,orders: delivered status but no delivered date,8,excluded from delivery metrics
+nulls,orders: order_approved_at is NULL,160,funnel counts them as not approved
+nulls,products: category with no English translation,13,fall back to Portuguese name
+nulls,products: product_category_name is NULL,610,"reported as ""unknown"" category"
+orphans,order_items without a product,0,none needed
+orphans,order_items without a seller,0,none needed
+orphans,order_items without an order,0,none needed
+orphans,orders with no items,775,no revenue; stay in the funnel
+orphans,orders with no payment row,1,none needed
+orphans,orders without a customer,0,none needed
+orphans,payments without an order,0,none needed
+orphans,reviews without an order,0,none needed

@@ -1,0 +1,6 @@
+stage_no,stage,orders,step_conversion_pct,dropped,step_dropoff_pct,pct_of_purchased
+1,purchased,99092.0,,,,100.0
+2,approved,98957.0,99.86,135.0,0.14,99.86
+3,shipped,97362.0,98.39,1595.0,1.61,98.25
+4,delivered,96189.0,98.8,1173.0,1.2,97.07
+5,reviewed,96189.0,100.0,0.0,0.0,97.07

@@ -1,0 +1,10 @@
+pandas
+duckdb
+plotly
+kaleido
+matplotlib
+seaborn
+jupyter
+nbconvert
+ipykernel
+nbformat
